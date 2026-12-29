@@ -3,7 +3,6 @@
 <div align="center">
     <a href="https://github.com/iTzArshia/Discord-Bot-Template/stargazers"> <img src="https://img.shields.io/github/stars/iTzArshia/Discord-Bot-Template.svg" alt="GitHub stars"/> </a>
     <a href="https://github.com/iTzArshia/Discord-Bot-Template/network"> <img src="https://img.shields.io/github/forks/iTzArshia/Discord-Bot-Template.svg" alt="GitHub forks"/> </a>
-    <a href="https://discord.gg/nKrBshQvcK"> <img src="https://badgen.net/discord/members/nKrBshQvcK" alt="iTz Development Discord"/> </a>
     <a href="https://discord.gg/8hr9CRqmfc"> <img src="https://badgen.net/discord/members/8hr9CRqmfc" alt="iTz Club Discord"/> </a>
 </div>
 
